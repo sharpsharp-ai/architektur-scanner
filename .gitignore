@@ -1,0 +1,10 @@
+# Laufzeit-Artefakte des Scanners (werden bei jedem Run neu erzeugt)
+logs/*.log
+output/seen_ids.json
+
+# Virtuelle Umgebung (lokal, nicht ins Repo)
+.venv/
+
+# Python-Bytecode
+__pycache__/
+*.pyc

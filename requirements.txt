@@ -1,0 +1,9 @@
+# Architektur-Ausschreibungs-Scanner — Python-Abhängigkeiten
+# Installation: pip install -r requirements.txt
+
+requests>=2.28.0        # HTTP-Requests (oft systemseitig vorhanden)
+PyYAML>=6.0             # YAML-Config (oft systemseitig vorhanden)
+Jinja2>=3.1             # HTML-Template-Rendering (oft systemseitig vorhanden)
+
+# Optional (für erweiterte RSS-Verarbeitung):
+# feedparser>=6.0       # Robuster RSS/Atom-Parser (Fallback auf stdlib.xml wenn fehlt)

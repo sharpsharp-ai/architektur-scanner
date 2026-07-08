@@ -1,0 +1,316 @@
+{
+  "stats": {
+    "gesamt": 291,
+    "quellen_count": 4,
+    "quellen_str": "TED EU (Amtsblatt EU) (282) · service.bund.de (166) · wettbewerbe-aktuell.de (51) · Architektenkammern (1)"
+  },
+  "ausschreibungen": [
+    {
+      "id": "e1135f108173",
+      "titel": "Architekturwettbewerb Strobl Fürstenberg - Gemeinsam Leben",
+      "auftraggeber": "Gemeinde Strobl am Wolfgangsee",
+      "quelle": "TED EU",
+      "quelle_url": "https://ted.europa.eu/de/notice/450259-2026",
+      "datum_veroeffentlicht": "2026-07-01",
+      "frist": "2026-08-31",
+      "land": "AT",
+      "region": "",
+      "beschreibung": "",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": true,
+      "bezahlt": null,
+      "score": 40,
+      "score_erklaerung": [
+        "+20 Architektur-Begriff: architektur",
+        "+15 Planungswettbewerb",
+        "+5 EU-Amtsblatt (Architektur)"
+      ]
+    },
+    {
+      "id": "a77066cfa306",
+      "titel": "8073 Feldkirchen bei Graz, EU-WEITER, OFFENER, EINSTUFIGER REALISIERUNGSWETTBEWERB mit anschließ. Verhandlungsverfahren für die Vergabe von Generalplanerleistungen - Bundesschulstandort Feldkirchen",
+      "auftraggeber": "Bundesimmobiliengesellschaft m.b.H.",
+      "quelle": "TED EU",
+      "quelle_url": "https://ted.europa.eu/de/notice/433814-2026",
+      "datum_veroeffentlicht": "2026-06-25",
+      "frist": "2026-10-07",
+      "land": "AT",
+      "region": "",
+      "beschreibung": "",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": true,
+      "bezahlt": null,
+      "score": 15,
+      "score_erklaerung": [
+        "+15 Planungswettbewerb"
+      ]
+    },
+    {
+      "id": "4a31fb9dd13c",
+      "titel": "S95512/20-MSZ9 (ZELT)/2024, REALISIERUNGSWETTBEWERB, „NeuErr Infrastrukturen für Mehrzweckhubschrauber AW 169M“ FlH FIALA FERNBRUGG, A-8943 Aigen im Ennstal, Ketten 1",
+      "auftraggeber": "Militärservicezentrum 9 - Zeltweg",
+      "quelle": "TED EU",
+      "quelle_url": "https://ted.europa.eu/de/notice/450201-2026",
+      "datum_veroeffentlicht": "2026-07-01",
+      "frist": null,
+      "land": "AT",
+      "region": "",
+      "beschreibung": "",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": true,
+      "bezahlt": null,
+      "score": 15,
+      "score_erklaerung": [
+        "+15 Planungswettbewerb"
+      ]
+    },
+    {
+      "id": "ccddb223dd1d",
+      "titel": "Umbau und Sanierung Stadtcafé Halberstadt - VgV-Verfahren: Objektplanung Gebäude und Innenräume LPH 3 - 9 sowie Besondere Leistungen",
+      "auftraggeber": "Stadt Halberstadt",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/07/6980822.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": null,
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 38820 Halberstadt Vergabestelle: Stadt Halberstadt Angebotsfrist: Veröffentlichungsende: 04.08.2026 11:00",
+      "cpv_codes": [],
+      "projekttyp": "Café",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 40,
+      "score_erklaerung": [
+        "+20 Projekttyp: Café",
+        "+20 Architektur-Begriff: objektplanung"
+      ]
+    },
+    {
+      "id": "d42da07817c8",
+      "titel": "Rahmenvertrag Kunstgutlogistik SSG - Straßentransporte",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438718G353804.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-08-03",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 76646 Bruchsal Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 03.08.2026 23:59 Veröffentlichungsende: 03.08.2026 23:59",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "c1bba7a5af93",
+      "titel": "Gas-, Wasser-, Entwässerungsanlagen nach DIN 18299, 18381",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438721G353807.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-08-11",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 68526 Ladenburg Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 11.08.2026 10:30 Veröffentlichungsende: 11.08.2026 10:30",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "d282f045a5ad",
+      "titel": "Grundleitungssanierung nach ATV DIN 18306",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438731G353814.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-07-28",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 75172 Pforzheim Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 28.07.2026 10:00 Veröffentlichungsende: 28.07.2026 10:00",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "777d89556b4b",
+      "titel": "Schlosserarbeiten Geländer",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438755G353830.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-08-04",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 79379 Müllheim Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 04.08.2026 10:15 Veröffentlichungsende: 04.08.2026 10:15",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "2e15e6a3ad37",
+      "titel": "ELT DIN 18382 Kabelverlegearbeiten",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438764G353836.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-08-04",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 76133 Karlsruhe Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 04.08.2026 10:30 Veröffentlichungsende: 04.08.2026 10:30",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "fda5b9bb1e3c",
+      "titel": "VE 026-5-3_26-J_Sektionaltore (RW-JVA)",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438768G353840.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-07-30",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 78628 Rottweil Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 30.07.2026 14:00 Veröffentlichungsende: 30.07.2026 14:00",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "b57bc42713d0",
+      "titel": "Trockenbauarbeiten",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438774G353845.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-07-28",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 75365 Calw Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 28.07.2026 10:15 Veröffentlichungsende: 28.07.2026 10:15",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "113c12cea863",
+      "titel": "2. BA Gerüstarbeiten",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438707G353798.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-07-28",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 71636 Ludwigsburg Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 28.07.2026 23:59 Veröffentlichungsende: 28.07.2026 23:59",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "7e1b6698ec81",
+      "titel": "3038 Vorgehängte hinterlüftete Fassade",
+      "auftraggeber": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+      "quelle": "service.bund.de",
+      "quelle_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/07/438785G353852.html#track=feed-callforbids",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": "2026-07-28",
+      "land": "DE",
+      "region": "",
+      "beschreibung": "Erfüllungsort: 73037 Göppingen Vergabestelle: Vermögens- und Hochbauverwaltung Baden-Württemberg Angebotsfrist: 28.07.2026 11:30 Veröffentlichungsende: 28.07.2026 11:30",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+10 Architektur-Begriff: hochbau",
+        "+20 Prioritätsregion: Baden-Württemberg"
+      ]
+    },
+    {
+      "id": "802743803676",
+      "titel": "Sanierung und Erweiterung Rathaus Dischingen, Interdisziplinäre Planungsleistungen (Objektplanung, Tragwerksplanung, HLS-Planung, Elektro-Planung)",
+      "auftraggeber": "",
+      "quelle": "wettbewerbe-aktuell.de",
+      "quelle_url": "https://www.wettbewerbe-aktuell.de/ausschreibung/sanierung-und-erweiterung-rathaus-dischingen-interdisziplinare-planungsleistungen-objektplanung-tragwerksplanung-hls-planung-elektro-planung-422352",
+      "datum_veroeffentlicht": "2026-07-08",
+      "frist": null,
+      "land": "DE",
+      "region": "",
+      "beschreibung": "",
+      "cpv_codes": [],
+      "projekttyp": "",
+      "budget_hinweis": "",
+      "wettbewerb": false,
+      "bezahlt": null,
+      "score": 30,
+      "score_erklaerung": [
+        "+20 Architektur-Begriff: objektplanung",
+        "+10 Spezialisierte Architektur-Plattform"
+      ]
+    }
+  ]
+}

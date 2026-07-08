@@ -1,0 +1,128 @@
+# ============================================================
+# Architektur-Ausschreibungs-Scanner — Konfiguration
+# Für: kleines Architekturbüro (9 Personen), DACH-Raum
+# ============================================================
+
+firma:
+  name: "Architekturbüro"
+  kontakt: ""           # E-Mail für Digest-Versand (optional)
+
+# ----------------------------------------------------------------
+# Projektprofil — bestimmt die Bewertungs-Logik
+# ----------------------------------------------------------------
+profil:
+  # Projekttypen die interessieren (Schlüsselwörter, case-insensitive)
+  projekttypen:
+    - Wohnungsbau
+    - Wohngebäude
+    - Mehrfamilienhaus
+    - Wohnanlage
+    - Kindergarten
+    - Kita
+    - Kindertagesstätte
+    - Bürogebäude
+    - Büro
+    - Café
+    - Gastronomie
+    - Gemeinschaftsraum
+    - Schulgebäude
+    - Gemeindezentrum
+    - Sozialgebäude
+
+  # Projektgröße (grobe Schätzung aus Ausschreibungstext)
+  budget_max_eur: 15_000_000   # 15 Mio. €
+  budget_min_eur: 100_000      # unter 100k uninteressant
+
+  # Regionen (ISO-3166-1 alpha-2, TED-Ländercodes)
+  laender:
+    - DE    # Deutschland
+    - AT    # Österreich
+    - CH    # Schweiz (nicht EU, aber EFTA/GATT)
+
+  # Bundesländer / Regionen priorisieren (für Scoring-Bonus)
+  regionen_prioritaet:
+    - Bayern
+    - Baden-Württemberg
+    - Hessen
+    - Nordrhein-Westfalen
+    - Berlin
+    - Brandenburg
+
+# ----------------------------------------------------------------
+# CPV-Codes — Architektur & Planung
+# ----------------------------------------------------------------
+cpv_codes:
+  primary:
+    - "71200000"   # Architektur und zugehörige Dienstleistungen
+    - "71210000"   # Beratende Architekturdienstleistungen
+    - "71220000"   # Architekturplanung
+    - "71221000"   # Architekturdienstleistungen für Gebäude
+    - "71222000"   # Architekturdienstleistungen für Freiräume
+    - "71223000"   # Architekturdienstleistungen für Gebäudeerweiterungen
+    - "71230000"   # Organisation von Architekturwettbewerben
+    - "71240000"   # Architektur-, Ingenieur- und Planungsdienstleistungen
+    - "71241000"   # Machbarkeitsstudie, Beratung, Analyse
+    - "71242000"   # Projektvorbereitung, Entwurf, Kostenschätzung
+    - "71245000"   # Genehmigungspläne, Ausführungspläne
+    - "71247000"   # Bauaufsicht
+    - "71248000"   # Projektaufsicht und Dokumentation
+    - "71250000"   # Architektur-, Ingenieur- und Vermessungsdienstleistungen
+    - "71251000"   # Architektur- und Gebäudevermessungsdienstleistungen
+    - "71300000"   # Ingenieurdienstleistungen (Generalplanung)
+  secondary:
+    - "45210000"   # Bauarbeiten für Gebäude (manchmal mit Planung ausgeschrieben)
+    - "45211000"   # Bauarbeiten für Mehrfamilienhäuser
+    - "45214000"   # Schulgebäude / Bildungseinrichtungen
+    - "45215000"   # Gebäude im Gesundheits- und Sozialwesen
+    - "45216000"   # Gebäude für Sicherheits- und Rettungsdienste
+
+# ----------------------------------------------------------------
+# Quellen — nur die tatsächlich vom Scanner genutzten & live-getesteten
+# Feeds. (competitionline, dtvp, ausschreibungsblatt und simap.ch sind
+# aktuell nicht erreichbar/kein nutzbarer Feed — siehe README
+# "Erweiterungsmöglichkeiten", falls sie später ergänzt werden sollen.)
+# ----------------------------------------------------------------
+quellen:
+  ted_eu:
+    aktiv: true
+    url: "https://ted.europa.eu/api/v3.0/notices/search"
+    max_results: 200
+    tage_zurueck: 14    # Notices der letzten N Tage
+
+  service_bund:
+    aktiv: true
+    # Alle deutschen Vergabestellen (Bund, Länder, Kommunen), ~500 Einträge
+    rss_url: "https://www.service.bund.de/Content/Globals/Functions/RSSFeed/RSSGenerator_Ausschreibungen.xml"
+
+  wettbewerbe_aktuell:
+    aktiv: true
+    # Öffentliche Ausschreibungs-/Wettbewerbsübersicht (Web-Scraping)
+    url: "https://www.wettbewerbe-aktuell.de/ausschreibungen"
+
+  architektenkammern:
+    aktiv: true
+    # Länderkammern (aktuell AKBW BW) — weitere in scanner.py ARCHITEKTENKAMMERN
+
+# ----------------------------------------------------------------
+# Scoring-Kriterien (Gewichtung 0-100)
+# ----------------------------------------------------------------
+scoring:
+  projekttyp_match: 40      # Projekttyp passt ins Portfolio (max, 20 pro Treffer)
+  region_prioritaet: 15     # Bevorzugte Region (reiner Bonus, trägt nicht allein)
+  budget_match: 25          # Projektgröße im Zielbereich
+  planungswettbewerb: 15    # Bonus für echte Planungswettbewerbe
+
+  # Das eigentliche Kern-Signal (+30 Planungsleistung) und die Negativ-Filter
+  # für reine Bauausführung/Fachplanung sind in scanner.py hinterlegt.
+
+  # Mindest-Score für Aufnahme in Digest
+  min_score: 30
+
+# ----------------------------------------------------------------
+# Ausgabe
+# ----------------------------------------------------------------
+ausgabe:
+  output_dir: "./output"
+  format: "html"            # html | markdown | beide
+  max_ergebnisse: 50        # Maximal im Digest
+  tage_zurueck: 7           # Für wöchentlichen Lauf
